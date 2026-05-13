@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alina's Graduation Project</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #ffeef5 0%, #fff5e6 50%, #e6f0ff 100%);
+            font-family: "Comic Sans MS", "Microsoft YaHei", "PingFang SC", cursive;
+            color: #333;
+            text-align: center;
+            padding: 20px;
+            overflow: hidden;
+            position: relative;
+        }
+        h1 {
+            font-size: clamp(2rem, 6vw, 4rem);
+            background: linear-gradient(45deg, #ff6b9d, #c66fbc, #6f9dff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 1.5rem;
+            letter-spacing: 2px;
+            animation: float 3s ease-in-out infinite;
+            z-index: 2;
+        }
+        h2 {
+            font-size: clamp(1.1rem, 3vw, 1.7rem);
+            color: #7a5a8a;
+            margin-bottom: 3rem;
+            font-weight: normal;
+            z-index: 2;
+        }
+        .btn-group {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            justify-content: center;
+            z-index: 2;
+        }
+        .btn {
+            background: linear-gradient(135deg, #ff6b9d, #c66fbc);
+            color: white;
+            border: none;
+            padding: 1.2rem 2.8rem;
+            font-size: 1.5rem;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 8px 20px rgba(198, 111, 188, 0.4);
+            transition: all 0.25s ease;
+            font-family: inherit;
+            font-weight: bold;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .btn:hover {
+            transform: translateY(-5px) scale(1.06);
+            box-shadow: 0 14px 28px rgba(198, 111, 188, 0.6);
+        }
+        .btn:active { transform: translateY(0) scale(0.98); }
+        .btn.btn-infinity {
+            background: linear-gradient(135deg, #6f9dff, #b566ff);
+            box-shadow: 0 8px 20px rgba(111, 157, 255, 0.4);
+        }
+        .btn.btn-infinity:hover {
+            box-shadow: 0 14px 28px rgba(111, 157, 255, 0.6);
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+        .deco {
+            position: absolute;
+            font-size: 2rem;
+            opacity: 0.5;
+            animation: spin 10s linear infinite;
+        }
+        .deco-1 { top: 10%; left: 8%; }
+        .deco-2 { top: 14%; right: 10%; animation-direction: reverse; }
+        .deco-3 { bottom: 12%; left: 12%; animation-direction: reverse; }
+        .deco-4 { bottom: 8%; right: 8%; }
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="deco deco-1">🎓</div>
+    <div class="deco deco-2">✨</div>
+    <div class="deco deco-3">💯</div>
+    <div class="deco deco-4">🎉</div>
+    <h1>Alina's Graduation Project</h1>
+    <h2>请您给本项目评分：</h2>
+    <div class="btn-group">
+        <a class="btn" href="thanks.html">100分</a>
+        <a class="btn btn-infinity" href="thanks.html">100+∞</a>
+    </div>
+</body>
+</html>

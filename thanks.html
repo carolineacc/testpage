@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>感谢评分 - Alina's Graduation Project</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #fff5e6 0%, #ffeef5 50%, #e6f0ff 100%);
+            font-family: "Comic Sans MS", "Microsoft YaHei", "PingFang SC", cursive;
+            color: #333;
+            text-align: center;
+            padding: 20px;
+        }
+        .emoji {
+            font-size: 4.5rem;
+            margin-bottom: 1.5rem;
+            animation: wiggle 1.2s ease infinite;
+            display: inline-block;
+        }
+        h1 {
+            font-size: clamp(1.5rem, 5vw, 3rem);
+            background: linear-gradient(45deg, #ff6b9d, #c66fbc, #6f9dff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            line-height: 1.6;
+            animation: pop 0.6s ease;
+            letter-spacing: 1px;
+        }
+        @keyframes pop {
+            0% { transform: scale(0.5); opacity: 0; }
+            70% { transform: scale(1.1); }
+            100% { transform: scale(1); opacity: 1; }
+        }
+        @keyframes wiggle {
+            0%, 100% { transform: rotate(-10deg); }
+            50% { transform: rotate(10deg); }
+        }
+        .back {
+            margin-top: 3rem;
+            color: #7a5a8a;
+            text-decoration: none;
+            font-size: 1rem;
+            opacity: 0.6;
+            transition: opacity 0.2s;
+        }
+        .back:hover { opacity: 1; }
+    </style>
+</head>
+<body>
+    <div class="emoji">🎉</div>
+    <h1>感谢您的评分，<br>私聊主包领取奖励！</h1>
+    <a href="index.html" class="back">← 返回评分页</a>
+</body>
+</html>
